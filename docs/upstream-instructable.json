@@ -1,0 +1,1226 @@
+{
+    "favorites": 493,
+    "pastContestEntries": [{
+        "onlyUS": false,
+        "bannerUrlMedium": "https://content.instructables.com/F86/0JPV/KOYC1GTH/F860JPVKOYC1GTH.jpg",
+        "urlString": "arduino2021",
+        "bannerUrl": "https://content.instructables.com/F86/0JPV/KOYC1GTH/F860JPVKOYC1GTH.jpg",
+        "bannerFileId": "F860JPVKOYC1GTH",
+        "title": "Arduino Contest",
+        "locale": "en_US",
+        "type": "CONTEST",
+        "studentPrizeCount": 0,
+        "prizeCount": 25,
+        "bannerUrlLarge": "https://content.instructables.com/F86/0JPV/KOYC1GTH/F860JPVKOYC1GTH.jpg",
+        "studentOnly": false,
+        "indexTags": ["internal"],
+        "bannerUrlSmall": "https://content.instructables.com/F86/0JPV/KOYC1GTH/F860JPVKOYC1GTH.jpg",
+        "hasAppleProducts": false,
+        "id": "VNPVO2GKOA1JD7W",
+        "state": "closed",
+        "deadline": "2021-07-19 23:59:00",
+        "startDate": "2021-05-24 00:00:00",
+        "resourceType": "InstructablesContest"
+    }],
+    "featureFlag": true,
+    "keywords": [
+        "arduino",
+        "quadruped",
+        "robot",
+        "robotics",
+        "servo",
+        "micro",
+        "leg",
+        "kinematics",
+        "cool",
+        "dynamic",
+        "ide",
+        "mini",
+        "miniature",
+        "small",
+        "tiny",
+        "cute",
+        "pet",
+        "robotic pet",
+        "dog",
+        "four legged",
+        "legged",
+        "sensor",
+        "shield",
+        "design",
+        "3d print",
+        "3d printer",
+        "digital fabrication",
+        "fusion",
+        "fusion360"
+    ],
+    "commentingEnabled": true,
+    "homePageFeaturedBy": "jessyratfink",
+    "urlString": "Arduino-Powered-Micro-Quadruped",
+    "downloadUrl": "https://content.instructables.com/F2F/HMD9/KRAN0KB4/F2FHMD9KRAN0KB4.jpg",
+    "publishDate": "2021-07-19 12:40:41.0",
+    "usesAutodeskSoftware": true,
+    "showUrl": "/Arduino-Powered-Micro-Quadruped/",
+    "title": "Arduino Powered Micro Quadruped",
+    "type": "Step by Step",
+    "locale": "en_US",
+    "homePageFeatureGiftSent": false,
+    "indexTags": [
+        "internal",
+        "fusion360"
+    ],
+    "coverImage": {
+        "image": true,
+        "embedType": "NONE",
+        "name": "F1ALA0JKRAN1LSF.jpeg",
+        "modifiedDate": "2021-07-19 11:37:50.0",
+        "width": 3943,
+        "mosaic": false,
+        "downloadUrl": "https://content.instructables.com/F2F/HMD9/KRAN0KB4/F2FHMD9KRAN0KB4.jpg",
+        "imageNotes": [],
+        "id": "F2FHMD9KRAN0KB4",
+        "height": 3285
+    },
+    "maxStepsAllowed": 151,
+    "id": "EDR0HAAKR4X8T1J",
+    "editVersion": 291,
+    "homePageFeaturedDate": "2021-07-19 12:41:38.0",
+    "views": 68112,
+    "hideFromSearchEngine": false,
+    "numStepsByWordCount": 2,
+    "featuredBy": "jessyratfink",
+    "comments": 66,
+    "author": {
+        "downloadUrl": "https://content.instructables.com/FIU/LJMA/K1RVL09Q/FIULJMAK1RVL09Q.png",
+        "about": "We are two young inventors, Kousheek Chakraborty and Satya Schiavina. We like using digital fabrication, electronics and various other fields of knowledge to create projects that focus on simplicity, efficiency, utility, and aesthetics. Be sure to follow us on Instagram @__technovation__ to get frequent updates on our builds.",
+        "id": "MS6SSK8I3VHCG5V",
+        "screenName": "Technovation",
+        "isAdmin": false,
+        "followersCount": 1164,
+        "recent": [
+            {
+                "urlString": "Long-Range-Autonomous-Boat",
+                "downloadUrl": "https://content.instructables.com/FDZ/2V90/KX4P03A3/FDZ2V90KX4P03A3.jpg",
+                "title": "Long Range Autonomous Boat"
+            },
+            {
+                "urlString": "DIY-Low-Cost-Spectrometer",
+                "downloadUrl": "https://content.instructables.com/F6H/G9ZX/KQ6MPUQX/F6HG9ZXKQ6MPUQX.jpg",
+                "title": "DIY Low Cost Spectrometer"
+            },
+            {
+                "urlString": "Automatic-Arduino-Powered-Camera-Slider-With-Pan-a",
+                "downloadUrl": "https://content.instructables.com/FVM/9HSL/KMOVXFS2/FVM9HSLKMOVXFS2.jpg",
+                "title": "Automatic Arduino Powered Camera Slider With Pan and Tilt"
+            },
+            {
+                "urlString": "Arduino-Powered-Painting-Robot",
+                "downloadUrl": "https://content.instructables.com/FKW/PFRA/KH3EX145/FKWPFRAKH3EX145.jpg",
+                "title": "Arduino Powered Painting Robot"
+            }
+        ]
+    },
+    "sponsoredFlag": false,
+    "steps": [
+        {
+            "stepIndex": 0,
+            "wordCount": 233,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3297.JPG",
+                    "modifiedDate": "2021-07-17 23:57:01.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F1Z/PUQO/KR8CCQDB/F1ZPUQOKR8CCQDB.jpg",
+                    "imageNotes": [],
+                    "id": "F1ZPUQOKR8CCQDB",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3293.JPG",
+                    "modifiedDate": "2021-07-17 23:54:38.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FAT/7EB0/KR8CCQD3/FAT7EB0KR8CCQD3.jpg",
+                    "imageNotes": [],
+                    "id": "FAT7EB0KR8CCQD3",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3302.JPG",
+                    "modifiedDate": "2021-07-17 23:59:59.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FER/ESE0/KR8CCQDG/FERESE0KR8CCQDG.jpg",
+                    "imageNotes": [],
+                    "id": "FERESE0KR8CCQDG",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3325_edited.jpg",
+                    "modifiedDate": "2021-07-18 00:02:09.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FJR/4C12/KR8CCQDL/FJR4C12KR8CCQDL.jpg",
+                    "imageNotes": [],
+                    "id": "FJR4C12KR8CCQDL",
+                    "height": 3286
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3325_edited_edited.jpg",
+                    "modifiedDate": "2021-07-19 08:11:08.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FD4/RRSC/KRAN1LOA/FD4RRSCKRAN1LOA.jpg",
+                    "imageNotes": [],
+                    "id": "FD4RRSCKRAN1LOA",
+                    "height": 3286
+                },
+                {
+                    "image": true,
+                    "embedHtmlCode": "<iframe allowfullscreen=\"\" frameborder=\"0\" height=\"576\" src=\"https://www.youtube.com/embed/Gz9LlvCPZIA?feature=oembed\" width=\"1024\"><\/iframe>",
+                    "downloadUrl": "https://content.instructables.com/FO7/K1E2/KRAN1LTZ/FO7K1E2KRAN1LTZ.jpg",
+                    "imageNotes": [],
+                    "embedAuthor": "Technovation Projects",
+                    "embedType": "VIDEO",
+                    "name": "Arduino Powered Micro Quadruped",
+                    "modifiedDate": "2021-07-19 08:16:46.0",
+                    "width": 480,
+                    "mosaic": false,
+                    "id": "FO7K1E2KRAN1LTZ",
+                    "embedResourceUrl": "https://youtu.be/Gz9LlvCPZIA",
+                    "embedHost": "YouTube",
+                    "height": 360
+                }
+            ],
+            "showUrl": "/Arduino-Powered-Micro-Quadruped/",
+            "id": "SQ1HVK1KR4X8T1I",
+            "title": "Arduino Powered Micro Quadruped",
+            "body": "<p>From the previous projects on this page, you can probably see that I have a deep interest in robotic projects. In one of my previous Instructables, I built a quadruped robot using large heavy-duty servo motors, and this time I decided to try and make a micro version of the quadruped robot that is significantly more versatile and nimble. In this Instructable, I will show you the design and assembly of the robotic micro quadruped.<\/p><p>The primary goal while building this project was to make the system as small as possible while being robust so that while experimenting with various walking and running gaits I wouldn't have to constantly worry about the hardware failing. This allowed me to push the hardware to its limit and experiment with complex gaits and motions. A secondary goal was to make the quadruped relatively low-cost using readily available hobby parts and 3D printing which allowed for rapid prototyping. These two goals combined provide a robust foundation to perform various experiments, letting one develop the quadruped for more specific requirements such as navigation, obstacle avoidance, and dynamic locomotion.<\/p><p>Follow on to create your own Arduino Powered Micro Quadruped and do drop a favorite and follow this page if you enjoyed the project and decide to build your own version. I would love to see your own versions so do post your creations using the \"<strong>I made it<\/strong>\" section.<\/p>",
+            "url": "https://www.instructables.com/Arduino-Powered-Micro-Quadruped/"
+        },
+        {
+            "stepIndex": 1,
+            "wordCount": 206,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Untitled1.png",
+                    "modifiedDate": "2021-07-18 02:50:11.0",
+                    "width": 1366,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FW8/2RHI/KR8CCRWY/FW82RHIKR8CCRWY.png",
+                    "imageNotes": [],
+                    "id": "FW82RHIKR8CCRWY",
+                    "height": 727
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Untitled.png",
+                    "modifiedDate": "2021-07-18 02:50:07.0",
+                    "width": 1366,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FLB/9EGQ/KR8CCRWU/FLB9EGQKR8CCRWU.png",
+                    "imageNotes": [],
+                    "id": "FLB9EGQKR8CCRWU",
+                    "height": 728
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Untitled2.png",
+                    "modifiedDate": "2021-07-18 02:51:18.0",
+                    "width": 1366,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F4T/95ON/KR8CCRZ7/F4T95ONKR8CCRZ7.png",
+                    "imageNotes": [],
+                    "id": "F4T95ONKR8CCRZ7",
+                    "height": 727
+                }
+            ],
+            "showUrl": "/Arduino-Powered-Micro-Quadruped/step1/Overview-and-Design-Process/",
+            "id": "S2LCZUWKR4X8T2B",
+            "title": "Overview and Design Process",
+            "body": "<p>The quadruped was designed in Autodesk's free-to-use <a href=\"https://www.autodesk.in/products/fusion-360/overview\" rel=\"nofollow noopener noreferrer\">Fusion 360<\/a> 3d modelling software. I began by importing the micro servo motors into the design and built the legs and body around them. The design was made with simplicity and robustness in mind since I hoped to experiment with various dynamic gaits that would push the hardware to its limits. Another goal while designing the quadruped was to keep the model as compact as possible to make maximum use of the torque provided by the servo motors. The dimensions of the links were made to achieve a large range of motion while minimizing the overall length. Making them too short would make the 3D printed parts collide, reducing the range of motion, and making it too long would exert unnecessary torque on the actuators. Finally, I designed the body of the robot onto which the Arduino and other electronic components would mount. I have also left additional mounting points on the top panel of the body to accommodate other sensors and instruments and making the project scalable for further improvements. One could add sensors such as distance sensors, cameras or other actuated mechanisms such as robotic grippers. <\/p><p><strong><u>Note:<\/u><\/strong> The parts are included in one of the following steps.<\/p>",
+            "url": "https://www.instructables.com/Arduino-Powered-Micro-Quadruped/step1/Overview-and-Design-Process/"
+        },
+        {
+            "stepIndex": 2,
+            "wordCount": 145,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3356.JPG",
+                    "modifiedDate": "2021-07-17 23:45:54.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FDG/GHNW/KR8CCQCO/FDGGHNWKR8CCQCO.jpg",
+                    "imageNotes": [],
+                    "id": "FDGGHNWKR8CCQCO",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3362.JPG",
+                    "modifiedDate": "2021-07-18 02:39:28.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F7D/AAJ5/KR8CCR4M/F7DAAJ5KR8CCR4M.jpg",
+                    "imageNotes": [],
+                    "id": "F7DAAJ5KR8CCR4M",
+                    "height": 3456
+                }
+            ],
+            "showUrl": "/Arduino-Powered-Micro-Quadruped/step2/Materials-Needed/",
+            "id": "SV43Y3LKR4X8T2E",
+            "title": "Materials Needed",
+            "body": "<p>Here is the list of all the components and parts required to make your very own Arduino Powered Micro Quadruped. All parts should be commonly available and easy to find in local hardware shops or online.<\/p><p><strong><u>ELECTRONICS:<\/u><\/strong><\/p><ul>   <li><strong>Arduino Uno<\/strong> x 1   <\/li><li><strong>Towerpro MG90s micro servo motor<\/strong> x 12   <\/li><li><strong>Arduino Sensor Shield<\/strong> (I recommend the V5 version but I had the V4 version) <\/li><\/ul><p><u><strong>HARDWARE:<\/strong><\/u><\/p><ul>   <li><strong>3D printer filament<\/strong> (in case you don't own a 3D printer, there should be a 3D printer in a local workspace or the prints can be done online for quite cheap) <\/li><\/ul><p><strong><u>TOOLS:<\/u><\/strong><\/p><ul>   <li><strong>3D printer<\/strong><\/li><\/ul><p>The most significant cost of this project is the 12 servo motors. I recommend going for the mid-range to high-range version instead of using the cheap ones with plastic gears since they tend to break easily. Excluding the tools, the total cost of this project is approximately 60$.<\/p>",
+            "url": "https://www.instructables.com/Arduino-Powered-Micro-Quadruped/step2/Materials-Needed/"
+        },
+        {
+            "stepIndex": 3,
+            "wordCount": 162,
+            "files": [{
+                "image": true,
+                "embedType": "NONE",
+                "name": "IMG_3364.JPG",
+                "modifiedDate": "2021-07-18 02:40:47.0",
+                "width": 5184,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/FEH/L4YB/KR8CCR61/FEHL4YBKR8CCR61.jpg",
+                "imageNotes": [],
+                "id": "FEHL4YBKR8CCR61",
+                "height": 3456
+            }],
+            "showUrl": "/Arduino-Powered-Micro-Quadruped/step3/Power-of-the-Arduino/",
+            "id": "SGCWZEPKR8CCQ9D",
+            "title": "Power of the Arduino",
+            "body": "<p>An Arduino Uno was used in this project. The Arduino was responsible to compute the motion paths of the various gaits that were tested and instructed the actuators to move to precise angles at precise speeds to create a smooth walking motion. An Arduino is a great choice for developing projects because of its versatility. It provides a bunch of IO pins and also provides communication interfaces such as serial, I2C, and SPI to communicate with other microcontrollers and sensors. The Arduino also provides a great platform for rapid prototyping and testing and also gives developers room for improvements and expandability. In this project, further versions will include an Inertial Measurement Unit for motion processing such as fall detection and dynamic locomotion on uneven terrain and a distance measuring sensor to avoid obstacles.<\/p><p>The <a href=\"https://www.arduino.cc/en/software\" rel=\"nofollow noopener noreferrer\">Arduino IDE<\/a> was used for this project. (Arduino also provides a web-based IDE)<\/p><p><strong><u>Note:<\/u><\/strong> The programs for the robot can be downloaded from one of the following steps.<\/p>",
+            "url": "https://www.instructables.com/Arduino-Powered-Micro-Quadruped/step3/Power-of-the-Arduino/"
+        },
+        {
+            "stepIndex": 4,
+            "wordCount": 139,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3354.JPG",
+                    "modifiedDate": "2021-07-17 23:43:26.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FSU/J77U/KR8CCQCK/FSUJ77UKR8CCQCK.jpg",
+                    "imageNotes": [],
+                    "id": "FSUJ77UKR8CCQCK",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3355.JPG",
+                    "modifiedDate": "2021-07-17 23:44:35.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FX2/78SN/KR8CCQCM/FX278SNKR8CCQCM.jpg",
+                    "imageNotes": [],
+                    "id": "FX278SNKR8CCQCM",
+                    "height": 3456
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FET/VUTR/KRAN1M38/forge-derivs/26d5ccc61/leg3-cover.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "leg3-cover.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-07-19 08:30:41.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F7W/IIJZ/KRAN1TO6/F7WIIJZKRAN1TO6.png",
+                        "imageNotes": [],
+                        "id": "F7WIIJZKRAN1TO6",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "leg3 cover.stl",
+                    "modifiedDate": "2021-07-19 08:20:19.0",
+                    "downloadUrl": "https://content.instructables.com/FET/VUTR/KRAN1M38/FETVUTRKRAN1M38.stl",
+                    "id": "FETVUTRKRAN1M38",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FET/VUTR/KRAN1M38/FETVUTRKRAN1M38.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FFK/3JIJ/KRAN1M3B/forge-derivs/63ae664a1/leg3-mirror.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "leg3-mirror.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-07-19 08:30:48.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FZF/VODX/KRAN1TO7/FZFVODXKRAN1TO7.png",
+                        "imageNotes": [],
+                        "id": "FZFVODXKRAN1TO7",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "leg3 mirror.stl",
+                    "modifiedDate": "2021-07-19 08:20:42.0",
+                    "downloadUrl": "https://content.instructables.com/FFK/3JIJ/KRAN1M3B/FFK3JIJKRAN1M3B.stl",
+                    "id": "FFK3JIJKRAN1M3B",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FFK/3JIJ/KRAN1M3B/FFK3JIJKRAN1M3B.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FY8/FJHS/KRAN1M3C/forge-derivs/093f22771/leg3.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "leg3.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-07-19 08:30:42.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F85/4KTI/KRAN0C7B/F854KTIKRAN0C7B.png",
+                        "imageNotes": [],
+                        "id": "F854KTIKRAN0C7B",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "leg3.stl",
+                    "modifiedDate": "2021-07-19 08:21:03.0",
+                    "downloadUrl": "https://content.instructables.com/FY8/FJHS/KRAN1M3C/FY8FJHSKRAN1M3C.stl",
+                    "id": "FY8FJHSKRAN1M3C",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FY8/FJHS/KRAN1M3C/FY8FJHSKRAN1M3C.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FSK/BMF0/KRAN1M3D/forge-derivs/8ec1c2ae1/wire-cover.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "wire-cover.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-07-19 08:30:40.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F8S/JOCV/KRAN1TN3/F8SJOCVKRAN1TN3.png",
+                        "imageNotes": [],
+                        "id": "F8SJOCVKRAN1TN3",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "wire cover.stl",
+                    "modifiedDate": "2021-07-19 08:21:09.0",
+                    "downloadUrl": "https://content.instructables.com/FSK/BMF0/KRAN1M3D/FSKBMF0KRAN1M3D.stl",
+                    "id": "FSKBMF0KRAN1M3D",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FSK/BMF0/KRAN1M3D/FSKBMF0KRAN1M3D.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F4W/IS1H/KRAN1M3F/forge-derivs/2e4799421/body.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "body.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-07-19 08:30:40.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FZQ/PVI4/KRAN1TN4/FZQPVI4KRAN1TN4.png",
+                        "imageNotes": [],
+                        "id": "FZQPVI4KRAN1TN4",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "body.stl",
+                    "modifiedDate": "2021-07-19 08:21:18.0",
+                    "downloadUrl": "https://content.instructables.com/F4W/IS1H/KRAN1M3F/F4WIS1HKRAN1M3F.stl",
+                    "id": "F4WIS1HKRAN1M3F",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F4W/IS1H/KRAN1M3F/F4WIS1HKRAN1M3F.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F0S/WHJM/KRAN1M3H/forge-derivs/03c504b31/leg1.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "leg1.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-07-19 08:30:41.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F78/EL8O/KRAN1JML/F78EL8OKRAN1JML.png",
+                        "imageNotes": [],
+                        "id": "F78EL8OKRAN1JML",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "leg1.stl",
+                    "modifiedDate": "2021-07-19 08:21:36.0",
+                    "downloadUrl": "https://content.instructables.com/F0S/WHJM/KRAN1M3H/F0SWHJMKRAN1M3H.stl",
+                    "id": "F0SWHJMKRAN1M3H",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F0S/WHJM/KRAN1M3H/F0SWHJMKRAN1M3H.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FVG/2QT9/KRAN1M3I/forge-derivs/2ded2bda1/leg2-cover.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "leg2-cover.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-07-19 08:30:47.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FK7/PVN4/KRAN1M7M/FK7PVN4KRAN1M7M.png",
+                        "imageNotes": [],
+                        "id": "FK7PVN4KRAN1M7M",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "leg2 cover.stl",
+                    "modifiedDate": "2021-07-19 08:21:52.0",
+                    "downloadUrl": "https://content.instructables.com/FVG/2QT9/KRAN1M3I/FVG2QT9KRAN1M3I.stl",
+                    "id": "FVG2QT9KRAN1M3I",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FVG/2QT9/KRAN1M3I/FVG2QT9KRAN1M3I.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FNM/T6OX/KRAN1M3K/forge-derivs/de9668ac1/leg2.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "leg2.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-07-19 08:30:41.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FEI/VGVN/KRAN1M7L/FEIVGVNKRAN1M7L.png",
+                        "imageNotes": [],
+                        "id": "FEIVGVNKRAN1M7L",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "leg2.stl",
+                    "modifiedDate": "2021-07-19 08:21:58.0",
+                    "downloadUrl": "https://content.instructables.com/FNM/T6OX/KRAN1M3K/FNMT6OXKRAN1M3K.stl",
+                    "id": "FNMT6OXKRAN1M3K",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FNM/T6OX/KRAN1M3K/FNMT6OXKRAN1M3K.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F5X/V7LV/KRAN1M3N/forge-derivs/60c0631c1/leg3-cover-mirror.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "leg3-cover-mirror.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-07-19 08:30:41.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F5V/FAX6/KRAN1JME/F5VFAX6KRAN1JME.png",
+                        "imageNotes": [],
+                        "id": "F5VFAX6KRAN1JME",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "leg3 cover mirror.stl",
+                    "modifiedDate": "2021-07-19 08:22:02.0",
+                    "downloadUrl": "https://content.instructables.com/F5X/V7LV/KRAN1M3N/F5XV7LVKRAN1M3N.stl",
+                    "id": "F5XV7LVKRAN1M3N",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F5X/V7LV/KRAN1M3N/F5XV7LVKRAN1M3N.stl",
+                    "embedHost": "instructables.com"
+                }
+            ],
+            "showUrl": "/Arduino-Powered-Micro-Quadruped/step4/Digitally-Fabricated-Parts/",
+            "id": "SP4V9SWKR4X8T33",
+            "title": "Digitally Fabricated Parts",
+            "body": "<p>The parts required for this project had to be custom designed therefore a 3D printer was used to print them out. The prints were made at 40% infill, 2 perimeters, 0.4mm nozzle, and a layer height of 0.1mm with PLA, color of your choice. Below you can find the complete list of parts and the STLs to print your own version.<\/p><p><strong><u>Note:<\/u><\/strong> From here on the parts will be referred to using the names in the list. <\/p><ul>  <li>leg1 x 4  <\/li><li>leg2 x 4  <\/li><li>leg2 cover x 4  <\/li><li>leg3 x 2  <\/li><li>leg3 cover x 2  <\/li><li>leg3 mirror x 2  <\/li><li>leg3 mirror cover x 2  <\/li><li>body x 1  <\/li><li>wire cover x 1  <\/li><li>servo horn spacer x 24 (optional, if your screws are too long) <\/li><\/ul><p>In total, excluding the spacers, there are 22 parts. The total printing time is about 20 hours.<\/p>",
+            "url": "https://www.instructables.com/Arduino-Powered-Micro-Quadruped/step4/Digitally-Fabricated-Parts/"
+        },
+        {
+            "stepIndex": 5,
+            "wordCount": 63,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3348.JPG",
+                    "modifiedDate": "2021-07-17 23:35:32.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FOF/2FLU/KR8CCQB6/FOF2FLUKR8CCQB6.jpg",
+                    "imageNotes": [],
+                    "id": "FOF2FLUKR8CCQB6",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3347.JPG",
+                    "modifiedDate": "2021-07-18 00:23:12.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F2Q/1GZW/KR8CCQEL/F2Q1GZWKR8CCQEL.jpg",
+                    "imageNotes": [],
+                    "id": "F2Q1GZWKR8CCQEL",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3346.JPG",
+                    "modifiedDate": "2021-07-18 00:21:51.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F1T/1NFB/KR8CCQEJ/F1T1NFBKR8CCQEJ.jpg",
+                    "imageNotes": [],
+                    "id": "F1T1NFBKR8CCQEJ",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3351.JPG",
+                    "modifiedDate": "2021-07-17 23:39:47.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FP9/7FGX/KR8CCQBW/FP97FGXKR8CCQBW.jpg",
+                    "imageNotes": [],
+                    "id": "FP97FGXKR8CCQBW",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3350.JPG",
+                    "modifiedDate": "2021-07-17 23:38:23.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FJG/HXGZ/KR8CCQBT/FJGHXGZKR8CCQBT.jpg",
+                    "imageNotes": [],
+                    "id": "FJGHXGZKR8CCQBT",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3349.JPG",
+                    "modifiedDate": "2021-07-17 23:36:53.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F34/QRWW/KR8CCQB7/F34QRWWKR8CCQB7.jpg",
+                    "imageNotes": [],
+                    "id": "F34QRWWKR8CCQB7",
+                    "height": 3456
+                }
+            ],
+            "showUrl": "/Arduino-Powered-Micro-Quadruped/step5/Preparing-the-Links/",
+            "id": "S35ZXD6KR4X8T3F",
+            "title": "Preparing the Links",
+            "body": "<p>Begin making the links by pushing the servo horns into the slots on the leg2 piece and using screws to attach the horns in place along with the leg2 cover. Next, push a micro servo motor into the dedicated slot on the leg1 piece and attach the motor firmly using two more screws.<\/p><p>Repeat this process with the rest of the 3 legs. <\/p>",
+            "url": "https://www.instructables.com/Arduino-Powered-Micro-Quadruped/step5/Preparing-the-Links/"
+        },
+        {
+            "stepIndex": 6,
+            "wordCount": 96,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3343.JPG",
+                    "modifiedDate": "2021-07-18 00:18:14.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FAH/6DHA/KR8CCQEF/FAH6DHAKR8CCQEF.jpg",
+                    "imageNotes": [],
+                    "id": "FAH6DHAKR8CCQEF",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3345.JPG",
+                    "modifiedDate": "2021-07-18 00:20:33.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FW7/V97T/KR8CCQEI/FW7V97TKR8CCQEI.jpg",
+                    "imageNotes": [],
+                    "id": "FW7V97TKR8CCQEI",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3344.JPG",
+                    "modifiedDate": "2021-07-18 00:19:24.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FIU/BXEC/KR8CCQEG/FIUBXECKR8CCQEG.jpg",
+                    "imageNotes": [],
+                    "id": "FIUBXECKR8CCQEG",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3342.JPG",
+                    "modifiedDate": "2021-07-18 00:17:02.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F5K/QV2G/KR8CCQEE/F5KQV2GKR8CCQEE.jpg",
+                    "imageNotes": [],
+                    "id": "F5KQV2GKR8CCQEE",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3341.JPG",
+                    "modifiedDate": "2021-07-18 00:15:48.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F5A/WQT3/KR8CCQEB/F5AWQT3KR8CCQEB.jpg",
+                    "imageNotes": [],
+                    "id": "F5AWQT3KR8CCQEB",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3340.JPG",
+                    "modifiedDate": "2021-07-18 00:14:37.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F9P/F2AD/KR8CCQE9/F9PF2ADKR8CCQE9.jpg",
+                    "imageNotes": [],
+                    "id": "F9PF2ADKR8CCQE9",
+                    "height": 3456
+                }
+            ],
+            "showUrl": "/Arduino-Powered-Micro-Quadruped/step6/Assembling-the-Legs/",
+            "id": "SW668UEKR4X8T4E",
+            "title": "Assembling the Legs",
+            "body": "<p>Next, push a servo horn into each of the leg3 and leg3 mirror pieces. Before securing the horn with screws along with the cover, pass the wires of the servo motor attached to the leg1 piece and an additional servo through the wire management slot between the leg3 piece and the leg3 cover piece. Screw the leg3 cover onto the leg3 piece using two screws and push the second servo into the slot on the leg3 piece and finally fasten the second servo with two more screws. <\/p><p>Repeat this process for the rest of the legs.<\/p>",
+            "url": "https://www.instructables.com/Arduino-Powered-Micro-Quadruped/step6/Assembling-the-Legs/"
+        },
+        {
+            "stepIndex": 7,
+            "wordCount": 51,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3353.JPG",
+                    "modifiedDate": "2021-07-17 23:42:13.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FZD/82QA/KR8CCQC5/FZD82QAKR8CCQC5.jpg",
+                    "imageNotes": [],
+                    "id": "FZD82QAKR8CCQC5",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3352.JPG",
+                    "modifiedDate": "2021-07-17 23:40:58.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F1S/2E6T/KR8CCQC2/F1S2E6TKR8CCQC2.jpg",
+                    "imageNotes": [],
+                    "id": "F1S2E6TKR8CCQC2",
+                    "height": 3456
+                }
+            ],
+            "showUrl": "/Arduino-Powered-Micro-Quadruped/step7/Assembling-the-Body/",
+            "id": "S3ZBIK2KR4X8T4L",
+            "title": "Assembling the Body",
+            "body": "<p>Mount 4 servo motors to the body using screws from the inside. Although it may be a bit tricky to mount the servos with screws from the <strong>inside<\/strong>, it is crucial because screws attached from the outside would interfere with the legs and reduce the range of motion of each leg.<\/p>",
+            "url": "https://www.instructables.com/Arduino-Powered-Micro-Quadruped/step7/Assembling-the-Body/"
+        },
+        {
+            "stepIndex": 8,
+            "wordCount": 54,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3338.JPG",
+                    "modifiedDate": "2021-07-18 00:12:05.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F2X/Q04B/KR8CCQE4/F2XQ04BKR8CCQE4.jpg",
+                    "imageNotes": [],
+                    "id": "F2XQ04BKR8CCQE4",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3337.JPG",
+                    "modifiedDate": "2021-07-18 00:10:47.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FY8/H82H/KR8CCQE3/FY8H82HKR8CCQE3.jpg",
+                    "imageNotes": [],
+                    "id": "FY8H82HKR8CCQE3",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3333.JPG",
+                    "modifiedDate": "2021-07-18 00:07:06.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FMS/0ZAX/KR8CCQDY/FMS0ZAXKR8CCQDY.jpg",
+                    "imageNotes": [],
+                    "id": "FMS0ZAXKR8CCQDY",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3332.JPG",
+                    "modifiedDate": "2021-07-18 00:05:48.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FNI/QMSW/KR8CCQDX/FNIQMSWKR8CCQDX.jpg",
+                    "imageNotes": [],
+                    "id": "FNIQMSWKR8CCQDX",
+                    "height": 3456
+                }
+            ],
+            "showUrl": "/Arduino-Powered-Micro-Quadruped/step8/Putting-It-All-Together/",
+            "id": "SS91XYBKR4X8T4M",
+            "title": "Putting It All Together",
+            "body": "<p>Attach the 4 leg3 pieces to each of the 4 servos on the body and use the leg2 link to join the second servo with the first servo connected to the leg1 link.<\/p><p>Repeat this process for the other 3 legs and with that the general assembly of your micro quadruped robot is ready.<\/p>",
+            "url": "https://www.instructables.com/Arduino-Powered-Micro-Quadruped/step8/Putting-It-All-Together/"
+        },
+        {
+            "stepIndex": 9,
+            "wordCount": 247,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3336.JPG",
+                    "modifiedDate": "2021-07-18 00:09:38.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FA1/8T0G/KR8CCQE2/FA18T0GKR8CCQE2.jpg",
+                    "imageNotes": [],
+                    "id": "FA18T0GKR8CCQE2",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3335.JPG",
+                    "modifiedDate": "2021-07-18 00:08:24.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FUI/WQRD/KR8CCQE1/FUIWQRDKR8CCQE1.jpg",
+                    "imageNotes": [],
+                    "id": "FUIWQRDKR8CCQE1",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3331.JPG",
+                    "modifiedDate": "2021-07-18 00:04:37.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FHW/WV4Y/KR8CCQDU/FHWWV4YKR8CCQDU.jpg",
+                    "imageNotes": [],
+                    "id": "FHWWV4YKR8CCQDU",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3339.JPG",
+                    "modifiedDate": "2021-07-18 00:13:13.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FTX/1EPY/KR8CCQE7/FTX1EPYKR8CCQE7.jpg",
+                    "imageNotes": [],
+                    "id": "FTX1EPYKR8CCQE7",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3330.JPG",
+                    "modifiedDate": "2021-07-18 00:03:27.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F0V/WAEL/KR8CCQDT/F0VWAELKR8CCQDT.jpg",
+                    "imageNotes": [],
+                    "id": "F0VWAELKR8CCQDT",
+                    "height": 3456
+                }
+            ],
+            "showUrl": "/Arduino-Powered-Micro-Quadruped/step9/Wire-Management-and-Circuit/",
+            "id": "S5QY11LKR4X8T4N",
+            "title": "Wire Management and Circuit",
+            "body": "<p>I decided to use a sensor shield that provided connections for servo motors. I would recommend that you use the <strong>sensor shield v5<\/strong> since it features an onboard external power supply port. However, the one that I used did not have this option. Looking at the sensor shield more closely, I noticed that the sensor shield was drawing power from the Arduino's onboard 5v pin (which is a terrible idea when it comes to high power servo motors since you risk damaging the Arduino). The fix to this problem was to bend the 5v pin on the sensor shield out of the way so that it would not connect to the 5v pin of the Arduino. In this way, we can now provide external power through the 5v pin without damaging the Arduino.<\/p><p>Begin by passing the wires through the body so that there are no extra wires hanging loose. Next, connect the servo ports to the sensor shield. The connections of the signal pins of the 12 servo motors are indicated in the table below.<\/p><p><strong><u>Note:<\/u><\/strong> Hip1Servo refers to the servo attached to the body. Hip2Servo refers to the servo attached to the leg.<\/p><p><strong>Leg 1 (forward left):<\/strong><\/p><ul>  <li>Hip1Servo &gt;&gt; 7  <\/li><li>Hip2Servo &gt;&gt; 6  <\/li><li>KneeServo &gt;&gt; 5 <\/li><\/ul><p><strong>Leg 2 (forward right):<\/strong><\/p><ul>  <li>Hip1Servo &gt;&gt; 4  <\/li><li>Hip2Servo &gt;&gt; 3  <\/li><li>KneeServo &gt;&gt; 2 <\/li><\/ul><p><strong>Leg 3 (back left):<\/strong><\/p><ul>  <li>Hip1Servo &gt;&gt; 13  <\/li><li>Hip2Servo &gt;&gt; 12  <\/li><li>KneeServo &gt;&gt; 11 <\/li><\/ul><p><strong>Leg 4 (back right):<\/strong><\/p><ul>  <li>Hip1Servo &gt;&gt; 10  <\/li><li>Hip2Servo &gt;&gt; 8  <\/li><li>KneeServo &gt;&gt; 9<\/li><\/ul>",
+            "url": "https://www.instructables.com/Arduino-Powered-Micro-Quadruped/step9/Wire-Management-and-Circuit/"
+        },
+        {
+            "stepIndex": 10,
+            "wordCount": 280,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3298.JPG",
+                    "modifiedDate": "2021-07-17 23:58:16.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FUN/CT4Y/KR8CCQDE/FUNCT4YKR8CCQDE.jpg",
+                    "imageNotes": [],
+                    "id": "FUNCT4YKR8CCQDE",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3301.JPG",
+                    "modifiedDate": "2021-07-17 23:59:07.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FBT/LS6K/KR8CCQDF/FBTLS6KKR8CCQDF.jpg",
+                    "imageNotes": [],
+                    "id": "FBTLS6KKR8CCQDF",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "main _ Arduino 1.8.13 7_19_2021 11_40_30 PM.png",
+                    "modifiedDate": "2021-07-19 11:12:34.0",
+                    "width": 1366,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F4O/SG6L/KRAN23JW/F4OSG6LKRAN23JW.png",
+                    "imageNotes": [],
+                    "id": "F4OSG6LKRAN23JW",
+                    "height": 705
+                }
+            ],
+            "showUrl": "/Arduino-Powered-Micro-Quadruped/step10/Initial-Setup/",
+            "id": "SUO0RESKR4X8T4O",
+            "title": "Initial Setup",
+            "body": "<p>Before beginning to program complex gaits and other movements, we need to set up the zero points of each servo. This gives the robot a reference point which it uses to perform various movements.<\/p><p>To avoid damages to the robot you can remove the servo horn links. <\/p><ol> <li>Begin by cloning the micro quadruped program from the following GitHub repo: <a href=\"https://github.com/kousheekc/Micro-Quadruped-Robot\" rel=\"nofollow noopener noreferrer\">https://github.com/kousheekc/Micro-Quadruped-Robot<\/a><\/li><li>Uncomment the 8th line of the <strong>main.ino<\/strong> file and comment out the rest of the lines in the setup and loop <\/li><li>Upload the file to the Arduino<\/li><\/ol><p>This code places each of the servos at 90 degrees. Once the servos have reached the 90-degree position you can reattach the links such that the legs are perfectly straight and the servo attached to the body is perpendicular to the top panel of the quadruped. <\/p><p>At this point, because of the design of the servo horns, some of the joints may still not be perfectly straight. The solution to this is to adjust the <strong>zero_positions <\/strong>array found on the 13th line of the <strong>Quadruped.h<\/strong> file. Each number represents the zero position of the corresponding servo (the order is the same as the order in which you attached the servo to the Arduino). Tweak these values a bit till the legs are perfectly straight. <\/p><p><strong><u>Note:<\/u><\/strong> Here are the values that I use although these values may not work for you: <\/p><p>int zero_positions[12] = {83, 89, 164, 85, 93, 3, 102, 90, 15, 90, 99, 175};<\/p><p>Also, note that this program can work with any quadruped that you build. Simply change the values in the constructor called on line 3 of <strong>main.ino. <\/strong>(More details can be found in the readme on the GitHub page)  <\/p>",
+            "url": "https://www.instructables.com/Arduino-Powered-Micro-Quadruped/step10/Initial-Setup/"
+        },
+        {
+            "stepIndex": 11,
+            "wordCount": 235,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_1539.JPG",
+                    "modifiedDate": "2021-07-19 11:10:55.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FCW/DPRC/KRAN23IR/FCWDPRCKRAN23IR.jpg",
+                    "imageNotes": [],
+                    "id": "FCWDPRCKRAN23IR",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_1541.JPG",
+                    "modifiedDate": "2021-07-19 11:12:08.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FBP/2NF2/KRAN23JT/FBP2NF2KRAN23JT.jpg",
+                    "imageNotes": [],
+                    "id": "FBP2NF2KRAN23JT",
+                    "height": 3456
+                }
+            ],
+            "showUrl": "/Arduino-Powered-Micro-Quadruped/step11/Brief-Introduction-to-Kinematics/",
+            "id": "SBF7Y4HKR4X8T4P",
+            "title": "Brief Introduction to Kinematics",
+            "body": "<p>To make the quadruped perform useful actions such as running, walking, and other movements the servos need to be programmed in the form of motion paths. Motion paths are paths along which the end effector (the feet in this case) travel along. There are two ways of achieving this:<\/p><ol> <li>One approach would be to feed the joint angles of the various motors in a brute force manner. This approach can be time-consuming, tedious, and also filled with errors since the judgment is purely visual. Instead, there is a smarter way of achieving the desired results. <\/li><li>The second approach revolves around feeding the coordinates of the end effector instead of all the joint angles. This is what is known as Inverse Kinematics. The user inputs coordinates and the joint angles adjust to position the end effector at the specified coordinates. This method can be considered as a black box that takes as inputs a coordinate and outputs the joint angles. Those who are interested in how the trigonometric equations of this black box were developed can look at the diagram above. For those who are not interested, the equations are already programmed and can be used using the pos function which takes as input x, y, z, which is the cartesian location of the end effector and outputs three angles corresponding to the motors.<\/li><\/ol><p>The program containing these functions can be found in the next step.<\/p>",
+            "url": "https://www.instructables.com/Arduino-Powered-Micro-Quadruped/step11/Brief-Introduction-to-Kinematics/"
+        },
+        {
+            "stepIndex": 12,
+            "wordCount": 52,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "main _ Arduino 1.8.13 7_19_2021 11_40_10 PM.png",
+                    "modifiedDate": "2021-07-19 11:12:31.0",
+                    "width": 1366,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FHY/QI0Z/KRAN23JU/FHYQI0ZKRAN23JU.png",
+                    "imageNotes": [],
+                    "id": "FHYQI0ZKRAN23JU",
+                    "height": 705
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "main _ Arduino 1.8.13 7_19_2021 11_40_18 PM.png",
+                    "modifiedDate": "2021-07-19 11:12:33.0",
+                    "width": 1366,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FTN/RTLL/KRAN23JV/FTNRTLLKRAN23JV.png",
+                    "imageNotes": [],
+                    "id": "FTNRTLLKRAN23JV",
+                    "height": 705
+                }
+            ],
+            "showUrl": "/Arduino-Powered-Micro-Quadruped/step12/Programming-the-Quadruped/",
+            "id": "S3EYTSVKR4X8T4R",
+            "title": "Programming the Quadruped",
+            "body": "<p>Once the wiring and initialization are complete, you can program the robot and generate cool motion paths so that the robot performs interesting tasks. After uploading the program, the robot should begin to walk. You can vary the parameters of the gait by using the various methods included in the robot class.<\/p>",
+            "url": "https://www.instructables.com/Arduino-Powered-Micro-Quadruped/step12/Programming-the-Quadruped/"
+        },
+        {
+            "stepIndex": 13,
+            "wordCount": 180,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3291.JPG",
+                    "modifiedDate": "2021-07-17 23:53:24.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FNQ/XLVU/KR8CCQCW/FNQXLVUKR8CCQCW.jpg",
+                    "imageNotes": [],
+                    "id": "FNQXLVUKR8CCQCW",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3325.JPG",
+                    "modifiedDate": "2021-07-18 00:01:48.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FUG/MF2Y/KR8CCQDK/FUGMF2YKR8CCQDK.jpg",
+                    "imageNotes": [],
+                    "id": "FUGMF2YKR8CCQDK",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3287.JPG",
+                    "modifiedDate": "2021-07-17 23:49:48.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FVR/QISL/KR8CCQCT/FVRQISLKR8CCQCT.jpg",
+                    "imageNotes": [],
+                    "id": "FVRQISLKR8CCQCT",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3288.JPG",
+                    "modifiedDate": "2021-07-17 23:51:01.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FRB/SFZO/KR8CCQCU/FRBSFZOKR8CCQCU.jpg",
+                    "imageNotes": [],
+                    "id": "FRBSFZOKR8CCQCU",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3289.JPG",
+                    "modifiedDate": "2021-07-17 23:52:11.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FJ4/XJFH/KR8CCQCV/FJ4XJFHKR8CCQCV.jpg",
+                    "imageNotes": [],
+                    "id": "FJ4XJFHKR8CCQCV",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3294.JPG",
+                    "modifiedDate": "2021-07-17 23:55:47.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FTS/AEHD/KR8CCQD6/FTSAEHDKR8CCQD6.jpg",
+                    "imageNotes": [],
+                    "id": "FTSAEHDKR8CCQD6",
+                    "height": 3456
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3313.JPG",
+                    "modifiedDate": "2021-07-18 00:00:57.0",
+                    "width": 5184,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FV4/QPEO/KR8CCQDJ/FV4QPEOKR8CCQDJ.jpg",
+                    "imageNotes": [],
+                    "id": "FV4QPEOKR8CCQDJ",
+                    "height": 3456
+                }
+            ],
+            "showUrl": "/Arduino-Powered-Micro-Quadruped/step13/Final-Results/",
+            "id": "SA6EIX5KR4X8T4S",
+            "title": "Final Results",
+            "body": "<p>The quadruped robot can take steps that vary from 4 to 1 cm long. The speed too can be varied while keeping the gait balanced. This quadruped provides a robust platform to experiment with various other gaits and other objectives such as jumping or complete tasks. I would recommend you try to change the motion paths of the legs to create your own gaits and discover how various gaits affect the performance of the robot. I have also left multiple mounting points at the top of the robot for additional sensors such as distance measuring sensors for obstacle avoidance tasks or IMU for dynamic gaits on uneven terrain. One could also experiment with an additional gripper arm mounted to the top of the robot since the robot is extremely stable and robust and won't tip over easily.<\/p><p>Hope you enjoyed this Instructable and it has inspired you to build your own, and do share your own versions in the \"I made it\" section\". Apart from that, feedback, questions, comment, concerns can be addressed in the comment section below.<\/p><p>Happy Making!<\/p>",
+            "url": "https://www.instructables.com/Arduino-Powered-Micro-Quadruped/step13/Final-Results/"
+        }
+    ],
+    "classifications": [
+        {
+            "channels": [{
+                "name": "arduino",
+                "title": "Arduino",
+                "type": "channel"
+            }],
+            "name": "circuits",
+            "title": "Circuits",
+            "type": "category"
+        },
+        {
+            "channels": [{
+                "name": "9",
+                "title": "9",
+                "type": "grade"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "10",
+                "title": "10",
+                "type": "grade"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "11",
+                "title": "11",
+                "type": "grade"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "12",
+                "title": "12",
+                "type": "grade"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "university",
+                "title": "University+",
+                "type": "grade"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "coding",
+                "title": "Coding",
+                "type": "subject"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "electronics",
+                "title": "Electronics",
+                "type": "subject"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "robotics",
+                "title": "Robotics",
+                "type": "subject"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "arduino",
+                "title": "Arduino",
+                "type": "subject"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "3d-printing",
+                "title": "3D Printing",
+                "type": "subject"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        }
+    ],
+    "license": {
+        "fullName": "Attribution-NonCommercial-ShareAlike",
+        "shortName": "by-nc-sa",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "editUrl": "/editInstructable/edit/EDR0HAAKR4X8T1J",
+    "modifiedDate": "2021-07-27 07:55:15.0",
+    "fullAccessFlag": false,
+    "homePageFeatureFlag": true,
+    "files": [],
+    "suppliesFiles": [],
+    "status": "PUBLISHED",
+    "featuredDate": "2021-07-19 12:41:38.0"
+}

@@ -1,0 +1,5 @@
+Instructables licence field: Attribution-NonCommercial-ShareAlike (by-nc-sa) - https://creativecommons.org/licenses/by-nc-sa/4.0/
+Article: https://www.instructables.com/Arduino-Powered-Micro-Quadruped/ by Technovation.
+Covers the article text, the attached STL files and the author photos/diagrams.
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
+Code linked by the article: https://github.com/kousheekc/Micro-Quadruped-Robot (redirects to kousheekc/PAWS-Quadruped-Robot-Basic) @ c61d8007609404c980688a4c7ac079872cf0e7cf - no licence (not mirrored; behaviour reference only).

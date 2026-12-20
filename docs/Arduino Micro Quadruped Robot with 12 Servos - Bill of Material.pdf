@@ -1,0 +1,936 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [20 0 R 41 0 R 46 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>
+endobj
+6 0 obj
+<< /Length 9937 >>
+stream
+0.0400 0.0400 0.0400 rg
+39.00 447.28 763.89 118.00 re f
+0.5000 0.5200 0.5500 RG
+0.65 w
+0.5000 0.5200 0.5500 RG
+0.35 w
+532.81 496.54 36.00 36.00 re S
+0.5000 0.5200 0.5500 RG
+0.35 w
+517.81 481.54 66.00 66.00 re S
+0.5000 0.5200 0.5500 RG
+0.35 w
+501.81 465.54 98.00 98.00 re S
+0.5000 0.5200 0.5500 RG
+0.35 w
+484.81 448.54 132.00 132.00 re S
+0.5000 0.5200 0.5500 RG
+0.45 w 344.56 514.54 m 787.61 514.54 l S
+0.5000 0.5200 0.5500 RG
+0.45 w 550.81 457.28 m 550.81 555.28 l S
+711.22 459.28 m 720.81 462.12 l 728.05 464.97 l 731.17 467.82 l 729.41 470.67 l 723.19 473.52 l 714.05 476.37 l 704.21 479.22 l 696.09 482.06 l 691.67 484.91 l 692.04 487.76 l 697.11 490.61 l 705.63 493.46 l 715.53 496.31 l 724.36 499.15 l 729.98 502.00 l 731.01 504.85 l 727.19 507.70 l 719.47 510.55 l 709.72 513.40 l 700.34 516.25 l 693.63 519.09 l 691.22 521.94 l 693.71 524.79 l 700.49 527.64 l 709.90 530.49 l 719.63 533.34 l 727.30 536.19 l 731.04 539.03 l 729.92 541.88 l 724.23 544.73 l 715.35 547.58 l 705.47 550.43 l 696.99 553.28 l S
+0.5000 0.5200 0.5500 RG
+0.45 w
+436.22 489.76 46.00 22.00 re S
+0.8500 0.3600 0.1400 RG
+0.80 w 44.00 495.28 m 797.89 495.28 l S
+0.8500 0.3600 0.1400 rg
+BT /F1 8.00 Tf 117.00 548.28 Td (B I L L   O F   M A T E R I A L S) Tj ET
+0.0400 0.0400 0.0400 rg
+113.00 521.03 396.50 22.05 re f
+1.0000 1.0000 1.0000 rg
+BT /F1 21.00 Tf 117.00 526.28 Td (Arduino Micro Quadruped Robot with 12) Tj ET
+0.0400 0.0400 0.0400 rg
+113.00 496.03 71.00 22.05 re f
+1.0000 1.0000 1.0000 rg
+BT /F1 21.00 Tf 117.00 501.28 Td (Servos) Tj ET
+0.8400 0.8600 0.8800 rg
+BT /F1 8.50 Tf 117.00 467.28 Td (Rev. 2026-12-20    15 items) Tj ET
+0.9500 0.9600 0.9800 rg
+0.8300 0.8600 0.9000 RG
+0.50 w
+39.00 405.28 254.63 26.00 re B
+0.0000 0.2700 0.6200 rg
+BT /F1 11.00 Tf 89.31 413.28 Td (View my models on Printables) Tj ET
+0.9500 0.9600 0.9800 rg
+0.8300 0.8600 0.9000 RG
+0.50 w
+293.63 405.28 254.63 26.00 re B
+0.0000 0.2700 0.6200 rg
+BT /F1 11.00 Tf 385.19 413.28 Td (Buy me a Beer) Tj ET
+0.9500 0.9600 0.9800 rg
+0.8300 0.8600 0.9000 RG
+0.50 w
+548.26 405.28 254.63 26.00 re B
+0.0000 0.2700 0.6200 rg
+BT /F1 11.00 Tf 584.83 413.28 Td (Join my club for exclusive models) Tj ET
+0.9300 0.9400 0.9500 rg
+0.6200 0.6500 0.6900 RG
+0.50 w
+39.00 372.28 763.89 19.00 re B
+0.0800 0.0900 0.1100 rg
+BT /F1 8.50 Tf 46.00 378.28 Td () Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F1 8.50 Tf 74.00 378.28 Td (Description) Tj ET
+0.6200 0.6500 0.6900 RG
+0.45 w 67.00 372.28 m 67.00 391.28 l S
+0.0800 0.0900 0.1100 rg
+BT /F1 8.50 Tf 402.62 378.28 Td (Qty) Tj ET
+0.6200 0.6500 0.6900 RG
+0.45 w 389.00 372.28 m 389.00 391.28 l S
+0.0800 0.0900 0.1100 rg
+BT /F1 8.50 Tf 462.75 378.28 Td (AliExpress) Tj ET
+0.6200 0.6500 0.6900 RG
+0.45 w 429.00 372.28 m 429.00 391.28 l S
+0.0800 0.0900 0.1100 rg
+BT /F1 8.50 Tf 553.62 378.28 Td (Amazon \(Geniuslink\)) Tj ET
+0.6200 0.6500 0.6900 RG
+0.45 w 539.00 372.28 m 539.00 391.28 l S
+0.0800 0.0900 0.1100 rg
+BT /F1 8.50 Tf 656.00 378.28 Td (Notes) Tj ET
+0.6200 0.6500 0.6900 RG
+0.45 w 649.00 372.28 m 649.00 391.28 l S
+0.0800 0.0900 0.1100 RG
+0.65 w 39.00 372.28 m 802.89 372.28 l S
+0.0800 0.1200 0.1800 rg
+39.00 354.28 763.89 18.00 re f
+1.0000 1.0000 1.0000 rg
+BT /F2 9.50 Tf 49.00 359.78 Td (ELECTRONICS) Tj ET
+0.7200 0.7600 0.8200 rg
+BT /F1 8.00 Tf 329.00 359.78 Td (5 items) Tj ET
+1.0000 1.0000 1.0000 rg
+0.6200 0.6500 0.6900 RG
+0.45 w
+39.00 299.28 763.89 55.00 re B
+0.6200 0.6500 0.6900 RG
+0.40 w 67.00 299.28 m 67.00 354.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 389.00 299.28 m 389.00 354.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 429.00 299.28 m 429.00 354.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 539.00 299.28 m 539.00 354.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 649.00 299.28 m 649.00 354.28 l S
+0.4800 0.5000 0.5300 rg
+BT /F1 8.50 Tf 48.75 323.78 Td (>>) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F1 9.00 Tf 74.00 340.28 Td (Arduino Uno R3 compatible board \(ATmega328P\)) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F2 9.00 Tf 406.75 323.78 Td (1) Tj ET
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 452.50 323.78 Td (AliExpress Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 452.50 322.28 m 515.50 322.28 l S
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 570.90 323.78 Td (Amazon Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 570.90 322.28 m 617.10 322.28 l S
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 341.28 Td (Main controller; IDE board type) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 331.28 Td (Arduino Uno. Needs a USB-B cable to) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 321.28 Td (flash and run. AE: pick "UNO R3) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 311.28 Td (with line".) Tj ET
+0.9650 0.9700 0.9750 rg
+0.6200 0.6500 0.6900 RG
+0.45 w
+39.00 244.28 763.89 55.00 re B
+0.6200 0.6500 0.6900 RG
+0.40 w 67.00 244.28 m 67.00 299.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 389.00 244.28 m 389.00 299.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 429.00 244.28 m 429.00 299.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 539.00 244.28 m 539.00 299.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 649.00 244.28 m 649.00 299.28 l S
+0.4800 0.5000 0.5300 rg
+BT /F1 8.50 Tf 48.75 268.78 Td (>>) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F1 9.00 Tf 74.00 285.28 Td (Sensor Shield V5 for Arduino Uno \(servo headers +) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F1 9.00 Tf 74.00 274.78 Td (power terminal\)) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F2 9.00 Tf 406.75 268.78 Td (1) Tj ET
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 452.50 268.78 Td (AliExpress Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 452.50 267.28 m 515.50 267.28 l S
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 570.90 268.78 Td (Amazon Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 570.90 267.28 m 617.10 267.28 l S
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 286.28 Td (Plugs on the Uno; 3-pin G/V/S rows) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 276.28 Td (for the 12 servos and a 2-pin) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 266.28 Td (terminal for servo power. Pick V5,) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 256.28 Td (not V4.) Tj ET
+1.0000 1.0000 1.0000 rg
+0.6200 0.6500 0.6900 RG
+0.45 w
+39.00 189.28 763.89 55.00 re B
+0.6200 0.6500 0.6900 RG
+0.40 w 67.00 189.28 m 67.00 244.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 389.00 189.28 m 389.00 244.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 429.00 189.28 m 429.00 244.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 539.00 189.28 m 539.00 244.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 649.00 189.28 m 649.00 244.28 l S
+0.4800 0.5000 0.5300 rg
+BT /F1 8.50 Tf 48.75 213.78 Td (>>) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F1 9.00 Tf 74.00 230.28 Td (MG90S metal gear micro servo, 180 degree) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F2 9.00 Tf 402.25 213.78 Td (x12) Tj ET
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 452.50 213.78 Td (AliExpress Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 452.50 212.28 m 515.50 212.28 l S
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 570.90 213.78 Td (Amazon Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 570.90 212.28 m 617.10 212.28 l S
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 231.28 Td (Three per leg, 180 degree metal) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 221.28 Td (gear. AE: pick "10Pcs 180 Degree" +) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 211.28 Td ("2Pcs 180 Degree". Amazon 2-pack:) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 201.28 Td (buy six.) Tj ET
+0.9650 0.9700 0.9750 rg
+0.6200 0.6500 0.6900 RG
+0.45 w
+39.00 134.28 763.89 55.00 re B
+0.6200 0.6500 0.6900 RG
+0.40 w 67.00 134.28 m 67.00 189.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 389.00 134.28 m 389.00 189.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 429.00 134.28 m 429.00 189.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 539.00 134.28 m 539.00 189.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 649.00 134.28 m 649.00 189.28 l S
+0.4800 0.5000 0.5300 rg
+BT /F1 8.50 Tf 48.75 158.78 Td (>>) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F1 9.00 Tf 74.00 175.28 Td (5 V 6 A plug-in power adapter, 5.5 x 2.1 mm barrel) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F2 9.00 Tf 406.75 158.78 Td (1) Tj ET
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 452.50 158.78 Td (AliExpress Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 452.50 157.28 m 515.50 157.28 l S
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 570.90 158.78 Td (Amazon Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 570.90 157.28 m 617.10 157.28 l S
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 176.28 Td (Feeds the 12 servos through the) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 166.28 Td (shield terminal. AE: pick 5V 6A and) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 156.28 Td (US plug. Plug 5.5 x 2.1 mm to fit) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 146.28 Td (the jack adapter.) Tj ET
+1.0000 1.0000 1.0000 rg
+0.6200 0.6500 0.6900 RG
+0.45 w
+39.00 90.28 763.89 44.00 re B
+0.6200 0.6500 0.6900 RG
+0.40 w 67.00 90.28 m 67.00 134.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 389.00 90.28 m 389.00 134.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 429.00 90.28 m 429.00 134.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 539.00 90.28 m 539.00 134.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 649.00 90.28 m 649.00 134.28 l S
+0.4800 0.5000 0.5300 rg
+BT /F1 8.50 Tf 48.75 109.28 Td (>>) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F1 9.00 Tf 74.00 120.28 Td (DC barrel jack adapter, female 5.5 x 2.1 mm to 2-pin) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F1 9.00 Tf 74.00 109.78 Td (screw terminal) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F2 9.00 Tf 406.75 109.28 Td (1) Tj ET
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 452.50 109.28 Td (AliExpress Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 452.50 107.78 m 515.50 107.78 l S
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 570.90 109.28 Td (Amazon Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 570.90 107.78 m 617.10 107.78 l S
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 121.28 Td (Takes the adapter plug; two short) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 111.28 Td (wires run from its terminal to the) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 101.28 Td (shield servo-power terminal.) Tj ET
+0.5500 0.5500 0.5500 rg
+BT /F1 8.00 Tf 784.89 18.00 Td (1/3) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Rect [39.00 405.28 293.63 431.28] /Border [0 0 0] /A << /S /URI /URI (https://www.printables.com/@TomKnox_1638033/models) >> >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [293.63 405.28 548.26 431.28] /Border [0 0 0] /A << /S /URI /URI (https://www.paypal.com/paypalme/TomKnox3d) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [548.26 405.28 802.89 431.28] /Border [0 0 0] /A << /S /URI /URI (https://www.printables.com/@TomKnox/store) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [434.00 301.28 534.00 352.28] /Border [0 0 0] /A << /S /URI /URI (https://s.click.aliexpress.com/e/_c4F8mQ0N) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [544.00 301.28 644.00 352.28] /Border [0 0 0] /A << /S /URI /URI (https://geni.us/0rrBqQ) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [434.00 246.28 534.00 297.28] /Border [0 0 0] /A << /S /URI /URI (https://s.click.aliexpress.com/e/_c3hed3nR) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [544.00 246.28 644.00 297.28] /Border [0 0 0] /A << /S /URI /URI (https://geni.us/NADG) >> >>
+endobj
+14 0 obj
+<< /Type /Annot /Subtype /Link /Rect [434.00 191.28 534.00 242.28] /Border [0 0 0] /A << /S /URI /URI (https://s.click.aliexpress.com/e/_c3j4x2kl) >> >>
+endobj
+15 0 obj
+<< /Type /Annot /Subtype /Link /Rect [544.00 191.28 644.00 242.28] /Border [0 0 0] /A << /S /URI /URI (https://geni.us/4sGiON) >> >>
+endobj
+16 0 obj
+<< /Type /Annot /Subtype /Link /Rect [434.00 136.28 534.00 187.28] /Border [0 0 0] /A << /S /URI /URI (https://s.click.aliexpress.com/e/_c4b2sLE9) >> >>
+endobj
+17 0 obj
+<< /Type /Annot /Subtype /Link /Rect [544.00 136.28 644.00 187.28] /Border [0 0 0] /A << /S /URI /URI (https://geni.us/dYh7fKj) >> >>
+endobj
+18 0 obj
+<< /Type /Annot /Subtype /Link /Rect [434.00 92.28 534.00 132.28] /Border [0 0 0] /A << /S /URI /URI (https://s.click.aliexpress.com/e/_c3CAextL) >> >>
+endobj
+19 0 obj
+<< /Type /Annot /Subtype /Link /Rect [544.00 92.28 644.00 132.28] /Border [0 0 0] /A << /S /URI /URI (https://geni.us/vXa3) >> >>
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 841.89 595.28] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Annots [7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R] /Contents 6 0 R >>
+endobj
+21 0 obj
+<< /Length 12992 >>
+stream
+0.0400 0.0400 0.0400 rg
+0.0800 0.0900 0.1100 RG
+0.50 w
+39.00 524.28 52.00 34.00 re B
+1.0000 1.0000 1.0000 rg
+BT /F2 12.00 Tf 51.00 537.28 Td (BOM) Tj ET
+0.0800 0.0900 0.1100 RG
+0.45 w
+91.00 524.28 382.00 34.00 re S
+0.0800 0.0900 0.1100 RG
+0.45 w
+473.00 524.28 329.89 34.00 re S
+0.0800 0.0900 0.1100 rg
+BT /F1 9.50 Tf 99.00 545.28 Td (Product/Project: Arduino Micro Quadruped Robot with 12 Servos) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F1 9.50 Tf 99.00 532.28 Td (Revision date: 2026-12-20) Tj ET
+0.0000 0.2700 0.6200 rg
+BT /F1 9.50 Tf 519.19 537.28 Td (https://www.printables.com/@TomKnox_1638033/models) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 519.19 535.78 m 756.69 535.78 l S
+0.9300 0.9400 0.9500 rg
+0.6200 0.6500 0.6900 RG
+0.50 w
+39.00 497.28 763.89 19.00 re B
+0.0800 0.0900 0.1100 rg
+BT /F1 8.50 Tf 46.00 503.28 Td () Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F1 8.50 Tf 74.00 503.28 Td (Description) Tj ET
+0.6200 0.6500 0.6900 RG
+0.45 w 67.00 497.28 m 67.00 516.28 l S
+0.0800 0.0900 0.1100 rg
+BT /F1 8.50 Tf 402.62 503.28 Td (Qty) Tj ET
+0.6200 0.6500 0.6900 RG
+0.45 w 389.00 497.28 m 389.00 516.28 l S
+0.0800 0.0900 0.1100 rg
+BT /F1 8.50 Tf 462.75 503.28 Td (AliExpress) Tj ET
+0.6200 0.6500 0.6900 RG
+0.45 w 429.00 497.28 m 429.00 516.28 l S
+0.0800 0.0900 0.1100 rg
+BT /F1 8.50 Tf 553.62 503.28 Td (Amazon \(Geniuslink\)) Tj ET
+0.6200 0.6500 0.6900 RG
+0.45 w 539.00 497.28 m 539.00 516.28 l S
+0.0800 0.0900 0.1100 rg
+BT /F1 8.50 Tf 656.00 503.28 Td (Notes) Tj ET
+0.6200 0.6500 0.6900 RG
+0.45 w 649.00 497.28 m 649.00 516.28 l S
+0.0800 0.0900 0.1100 RG
+0.65 w 39.00 497.28 m 802.89 497.28 l S
+0.0800 0.1200 0.1800 rg
+39.00 479.28 763.89 18.00 re f
+1.0000 1.0000 1.0000 rg
+BT /F2 9.50 Tf 49.00 484.78 Td (WIRING) Tj ET
+0.7200 0.7600 0.8200 rg
+BT /F1 8.00 Tf 329.00 484.78 Td (2 items) Tj ET
+1.0000 1.0000 1.0000 rg
+0.6200 0.6500 0.6900 RG
+0.45 w
+39.00 424.28 763.89 55.00 re B
+0.6200 0.6500 0.6900 RG
+0.40 w 67.00 424.28 m 67.00 479.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 389.00 424.28 m 389.00 479.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 429.00 424.28 m 429.00 479.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 539.00 424.28 m 539.00 479.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 649.00 424.28 m 649.00 479.28 l S
+0.4800 0.5000 0.5300 rg
+BT /F1 8.50 Tf 48.75 448.78 Td (>>) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F1 9.00 Tf 74.00 465.28 Td (22 AWG stranded hook-up wire, red and black) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F2 9.00 Tf 406.75 448.78 Td (1) Tj ET
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 452.50 448.78 Td (AliExpress Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 452.50 447.28 m 515.50 447.28 l S
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 570.90 448.78 Td (Amazon Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 570.90 447.28 m 617.10 447.28 l S
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 466.28 Td (Two 10 cm leads, jack adapter to) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 456.28 Td (shield terminal. AE: one coil per) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 446.28 Td (colour, buy 22 AWG red + 22 AWG) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 436.28 Td (ferrous \(black\).) Tj ET
+0.9650 0.9700 0.9750 rg
+0.6200 0.6500 0.6900 RG
+0.45 w
+39.00 380.28 763.89 44.00 re B
+0.6200 0.6500 0.6900 RG
+0.40 w 67.00 380.28 m 67.00 424.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 389.00 380.28 m 389.00 424.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 429.00 380.28 m 429.00 424.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 539.00 380.28 m 539.00 424.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 649.00 380.28 m 649.00 424.28 l S
+0.4800 0.5000 0.5300 rg
+BT /F1 8.50 Tf 48.75 399.28 Td (>>) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F1 9.00 Tf 74.00 410.28 Td (Small cable ties, 100 mm) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F2 9.00 Tf 406.75 399.28 Td (1) Tj ET
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 452.50 399.28 Td (AliExpress Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 452.50 397.78 m 515.50 397.78 l S
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 570.90 399.28 Td (Amazon Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 570.90 397.78 m 617.10 397.78 l S
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 411.28 Td (Bundle the servo leads inside the) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 401.28 Td (body and on each leg so they do not) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 391.28 Td (catch the joints.) Tj ET
+0.0800 0.1200 0.1800 rg
+39.00 362.28 763.89 18.00 re f
+1.0000 1.0000 1.0000 rg
+BT /F2 9.50 Tf 49.00 367.78 Td (HARDWARE) Tj ET
+0.7200 0.7600 0.8200 rg
+BT /F1 8.00 Tf 329.00 367.78 Td (3 items) Tj ET
+1.0000 1.0000 1.0000 rg
+0.6200 0.6500 0.6900 RG
+0.45 w
+39.00 318.28 763.89 44.00 re B
+0.6200 0.6500 0.6900 RG
+0.40 w 67.00 318.28 m 67.00 362.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 389.00 318.28 m 389.00 362.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 429.00 318.28 m 429.00 362.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 539.00 318.28 m 539.00 362.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 649.00 318.28 m 649.00 362.28 l S
+0.4800 0.5000 0.5300 rg
+BT /F1 8.50 Tf 48.75 337.28 Td (>>) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F1 9.00 Tf 74.00 348.28 Td (M2 x 8 mm self-tapping pan head screw) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F2 9.00 Tf 402.25 337.28 Td (x24) Tj ET
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 452.50 337.28 Td (AliExpress Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 452.50 335.78 m 515.50 335.78 l S
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 570.90 337.28 Td (Amazon Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 570.90 335.78 m 617.10 335.78 l S
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 349.28 Td (Clamp the 12 servo horns between) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 339.28 Td (links and covers \(2 per horn\). AE:) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 329.28 Td (pick "M2x8\(50pcs\)".) Tj ET
+0.9650 0.9700 0.9750 rg
+0.6200 0.6500 0.6900 RG
+0.45 w
+39.00 263.28 763.89 55.00 re B
+0.6200 0.6500 0.6900 RG
+0.40 w 67.00 263.28 m 67.00 318.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 389.00 263.28 m 389.00 318.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 429.00 263.28 m 429.00 318.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 539.00 263.28 m 539.00 318.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 649.00 263.28 m 649.00 318.28 l S
+0.4800 0.5000 0.5300 rg
+BT /F1 8.50 Tf 48.75 287.78 Td (>>) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F1 9.00 Tf 74.00 304.28 Td (M3 x 10 mm socket head cap screw) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F2 9.00 Tf 404.50 287.78 Td (x8) Tj ET
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 452.50 287.78 Td (AliExpress Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 452.50 286.28 m 515.50 286.28 l S
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 570.90 287.78 Td (Amazon Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 570.90 286.28 m 617.10 286.28 l S
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 305.28 Td (Four hold the Uno on the wire cover) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 295.28 Td (\(with nuts\), four hold the wire) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 285.28 Td (cover on the body. AE: pick M3 x) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 275.28 Td (10.) Tj ET
+1.0000 1.0000 1.0000 rg
+0.6200 0.6500 0.6900 RG
+0.45 w
+39.00 230.28 763.89 33.00 re B
+0.6200 0.6500 0.6900 RG
+0.40 w 67.00 230.28 m 67.00 263.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 389.00 230.28 m 389.00 263.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 429.00 230.28 m 429.00 263.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 539.00 230.28 m 539.00 263.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 649.00 230.28 m 649.00 263.28 l S
+0.4800 0.5000 0.5300 rg
+BT /F1 8.50 Tf 48.75 243.78 Td (>>) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F1 9.00 Tf 74.00 249.28 Td (M3 hex nut) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F2 9.00 Tf 404.50 243.78 Td (x4) Tj ET
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 452.50 243.78 Td (AliExpress Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 452.50 242.28 m 515.50 242.28 l S
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 570.90 243.78 Td (Amazon Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 570.90 242.28 m 617.10 242.28 l S
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 250.28 Td (Under the wire cover, on the four) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 240.28 Td (Uno screws. AE: pick "M3 50pcs".) Tj ET
+0.0800 0.1200 0.1800 rg
+39.00 212.28 763.89 18.00 re f
+1.0000 1.0000 1.0000 rg
+BT /F2 9.50 Tf 49.00 217.78 Td (SUPPLIES) Tj ET
+0.7200 0.7600 0.8200 rg
+BT /F1 8.00 Tf 329.00 217.78 Td (1 item) Tj ET
+1.0000 1.0000 1.0000 rg
+0.6200 0.6500 0.6900 RG
+0.45 w
+39.00 168.28 763.89 44.00 re B
+0.6200 0.6500 0.6900 RG
+0.40 w 67.00 168.28 m 67.00 212.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 389.00 168.28 m 389.00 212.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 429.00 168.28 m 429.00 212.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 539.00 168.28 m 539.00 212.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 649.00 168.28 m 649.00 212.28 l S
+0.4800 0.5000 0.5300 rg
+BT /F1 8.50 Tf 48.75 187.28 Td (>>) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F1 9.00 Tf 74.00 198.28 Td (PLA filament, 1.75 mm, 1 kg) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F2 9.00 Tf 406.75 187.28 Td (1) Tj ET
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 452.50 187.28 Td (AliExpress Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 452.50 185.78 m 515.50 185.78 l S
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 570.90 187.28 Td (Amazon Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 570.90 185.78 m 617.10 185.78 l S
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 199.28 Td (All 22 printed parts; about 150 g) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 189.28 Td (for one robot. Print at 40 percent) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 179.28 Td (infill.) Tj ET
+0.0800 0.1200 0.1800 rg
+39.00 150.28 763.89 18.00 re f
+1.0000 1.0000 1.0000 rg
+BT /F2 9.50 Tf 49.00 155.78 Td (TOOLS) Tj ET
+0.7200 0.7600 0.8200 rg
+BT /F1 8.00 Tf 329.00 155.78 Td (4 items) Tj ET
+1.0000 1.0000 1.0000 rg
+0.6200 0.6500 0.6900 RG
+0.45 w
+39.00 95.28 763.89 55.00 re B
+0.6200 0.6500 0.6900 RG
+0.40 w 67.00 95.28 m 67.00 150.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 389.00 95.28 m 389.00 150.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 429.00 95.28 m 429.00 150.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 539.00 95.28 m 539.00 150.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 649.00 95.28 m 649.00 150.28 l S
+0.4800 0.5000 0.5300 rg
+BT /F1 8.50 Tf 48.75 119.78 Td (>>) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F1 9.00 Tf 74.00 136.28 Td (Precision screwdriver set) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F2 9.00 Tf 406.75 119.78 Td (1) Tj ET
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 452.50 119.78 Td (AliExpress Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 452.50 118.28 m 515.50 118.28 l S
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 570.90 119.78 Td (Amazon Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 570.90 118.28 m 617.10 118.28 l S
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 137.28 Td (Phillips bits for the M2 horn) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 127.28 Td (screws and servo screws; small flat) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 117.28 Td (blade for the two screw terminals.) Tj ET
+0.9650 0.9700 0.9750 rg
+0.6200 0.6500 0.6900 RG
+0.45 w
+39.00 73.28 763.89 22.00 re B
+0.6200 0.6500 0.6900 RG
+0.40 w 67.00 73.28 m 67.00 95.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 389.00 73.28 m 389.00 95.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 429.00 73.28 m 429.00 95.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 539.00 73.28 m 539.00 95.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 649.00 73.28 m 649.00 95.28 l S
+0.4800 0.5000 0.5300 rg
+BT /F1 8.50 Tf 48.75 81.28 Td (>>) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F1 9.00 Tf 74.00 81.28 Td (Hex key set, metric \(2.5 mm\)) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F2 9.00 Tf 406.75 81.28 Td (1) Tj ET
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 452.50 81.28 Td (AliExpress Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 452.50 79.78 m 515.50 79.78 l S
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 570.90 81.28 Td (Amazon Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 570.90 79.78 m 617.10 79.78 l S
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 82.28 Td (Drives the M3 socket head screws.) Tj ET
+1.0000 1.0000 1.0000 rg
+0.6200 0.6500 0.6900 RG
+0.45 w
+39.00 40.28 763.89 33.00 re B
+0.6200 0.6500 0.6900 RG
+0.40 w 67.00 40.28 m 67.00 73.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 389.00 40.28 m 389.00 73.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 429.00 40.28 m 429.00 73.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 539.00 40.28 m 539.00 73.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 649.00 40.28 m 649.00 73.28 l S
+0.4800 0.5000 0.5300 rg
+BT /F1 8.50 Tf 48.75 53.78 Td (>>) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F1 9.00 Tf 74.00 59.28 Td (Wire stripper for 20-30 AWG) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F2 9.00 Tf 406.75 53.78 Td (1) Tj ET
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 452.50 53.78 Td (AliExpress Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 452.50 52.28 m 515.50 52.28 l S
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 570.90 53.78 Td (Amazon Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 570.90 52.28 m 617.10 52.28 l S
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 60.28 Td (Strips the ends of the two power) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 50.28 Td (leads.) Tj ET
+0.5500 0.5500 0.5500 rg
+BT /F1 8.00 Tf 784.89 18.00 Td (2/3) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Annot /Subtype /Link /Rect [473.00 524.28 802.89 558.28] /Border [0 0 0] /A << /S /URI /URI (https://www.printables.com/@TomKnox_1638033/models) >> >>
+endobj
+23 0 obj
+<< /Type /Annot /Subtype /Link /Rect [434.00 426.28 534.00 477.28] /Border [0 0 0] /A << /S /URI /URI (https://s.click.aliexpress.com/e/_c4MCd3TX) >> >>
+endobj
+24 0 obj
+<< /Type /Annot /Subtype /Link /Rect [544.00 426.28 644.00 477.28] /Border [0 0 0] /A << /S /URI /URI (https://geni.us/hyEASyu) >> >>
+endobj
+25 0 obj
+<< /Type /Annot /Subtype /Link /Rect [434.00 382.28 534.00 422.28] /Border [0 0 0] /A << /S /URI /URI (https://s.click.aliexpress.com/e/_c3BcXKZB) >> >>
+endobj
+26 0 obj
+<< /Type /Annot /Subtype /Link /Rect [544.00 382.28 644.00 422.28] /Border [0 0 0] /A << /S /URI /URI (https://geni.us/ChKj3dJ) >> >>
+endobj
+27 0 obj
+<< /Type /Annot /Subtype /Link /Rect [434.00 320.28 534.00 360.28] /Border [0 0 0] /A << /S /URI /URI (https://s.click.aliexpress.com/e/_c2RiLkNX) >> >>
+endobj
+28 0 obj
+<< /Type /Annot /Subtype /Link /Rect [544.00 320.28 644.00 360.28] /Border [0 0 0] /A << /S /URI /URI (https://geni.us/taszF) >> >>
+endobj
+29 0 obj
+<< /Type /Annot /Subtype /Link /Rect [434.00 265.28 534.00 316.28] /Border [0 0 0] /A << /S /URI /URI (https://s.click.aliexpress.com/e/_c3rXpkYN) >> >>
+endobj
+30 0 obj
+<< /Type /Annot /Subtype /Link /Rect [544.00 265.28 644.00 316.28] /Border [0 0 0] /A << /S /URI /URI (https://geni.us/6TBwp5) >> >>
+endobj
+31 0 obj
+<< /Type /Annot /Subtype /Link /Rect [434.00 232.28 534.00 261.28] /Border [0 0 0] /A << /S /URI /URI (https://s.click.aliexpress.com/e/_c4MmGuCH) >> >>
+endobj
+32 0 obj
+<< /Type /Annot /Subtype /Link /Rect [544.00 232.28 644.00 261.28] /Border [0 0 0] /A << /S /URI /URI (https://geni.us/XfiAh) >> >>
+endobj
+33 0 obj
+<< /Type /Annot /Subtype /Link /Rect [434.00 170.28 534.00 210.28] /Border [0 0 0] /A << /S /URI /URI (https://s.click.aliexpress.com/e/_c3Bdz5Tf) >> >>
+endobj
+34 0 obj
+<< /Type /Annot /Subtype /Link /Rect [544.00 170.28 644.00 210.28] /Border [0 0 0] /A << /S /URI /URI (https://geni.us/QSAAEh) >> >>
+endobj
+35 0 obj
+<< /Type /Annot /Subtype /Link /Rect [434.00 97.28 534.00 148.28] /Border [0 0 0] /A << /S /URI /URI (https://s.click.aliexpress.com/e/_c3xs4jFn) >> >>
+endobj
+36 0 obj
+<< /Type /Annot /Subtype /Link /Rect [544.00 97.28 644.00 148.28] /Border [0 0 0] /A << /S /URI /URI (https://geni.us/gKmw) >> >>
+endobj
+37 0 obj
+<< /Type /Annot /Subtype /Link /Rect [434.00 75.28 534.00 93.28] /Border [0 0 0] /A << /S /URI /URI (https://s.click.aliexpress.com/e/_c4DxxTKH) >> >>
+endobj
+38 0 obj
+<< /Type /Annot /Subtype /Link /Rect [544.00 75.28 644.00 93.28] /Border [0 0 0] /A << /S /URI /URI (https://geni.us/fDmVOFZ) >> >>
+endobj
+39 0 obj
+<< /Type /Annot /Subtype /Link /Rect [434.00 42.28 534.00 71.28] /Border [0 0 0] /A << /S /URI /URI (https://s.click.aliexpress.com/e/_c4exvaxF) >> >>
+endobj
+40 0 obj
+<< /Type /Annot /Subtype /Link /Rect [544.00 42.28 644.00 71.28] /Border [0 0 0] /A << /S /URI /URI (https://geni.us/itgsV) >> >>
+endobj
+41 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 841.89 595.28] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Annots [22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 27 0 R 28 0 R 29 0 R 30 0 R 31 0 R 32 0 R 33 0 R 34 0 R 35 0 R 36 0 R 37 0 R 38 0 R 39 0 R 40 0 R] /Contents 21 0 R >>
+endobj
+42 0 obj
+<< /Length 2929 >>
+stream
+0.0400 0.0400 0.0400 rg
+0.0800 0.0900 0.1100 RG
+0.50 w
+39.00 524.28 52.00 34.00 re B
+1.0000 1.0000 1.0000 rg
+BT /F2 12.00 Tf 51.00 537.28 Td (BOM) Tj ET
+0.0800 0.0900 0.1100 RG
+0.45 w
+91.00 524.28 382.00 34.00 re S
+0.0800 0.0900 0.1100 RG
+0.45 w
+473.00 524.28 329.89 34.00 re S
+0.0800 0.0900 0.1100 rg
+BT /F1 9.50 Tf 99.00 545.28 Td (Product/Project: Arduino Micro Quadruped Robot with 12 Servos) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F1 9.50 Tf 99.00 532.28 Td (Revision date: 2026-12-20) Tj ET
+0.0000 0.2700 0.6200 rg
+BT /F1 9.50 Tf 519.19 537.28 Td (https://www.printables.com/@TomKnox_1638033/models) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 519.19 535.78 m 756.69 535.78 l S
+0.9300 0.9400 0.9500 rg
+0.6200 0.6500 0.6900 RG
+0.50 w
+39.00 497.28 763.89 19.00 re B
+0.0800 0.0900 0.1100 rg
+BT /F1 8.50 Tf 46.00 503.28 Td () Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F1 8.50 Tf 74.00 503.28 Td (Description) Tj ET
+0.6200 0.6500 0.6900 RG
+0.45 w 67.00 497.28 m 67.00 516.28 l S
+0.0800 0.0900 0.1100 rg
+BT /F1 8.50 Tf 402.62 503.28 Td (Qty) Tj ET
+0.6200 0.6500 0.6900 RG
+0.45 w 389.00 497.28 m 389.00 516.28 l S
+0.0800 0.0900 0.1100 rg
+BT /F1 8.50 Tf 462.75 503.28 Td (AliExpress) Tj ET
+0.6200 0.6500 0.6900 RG
+0.45 w 429.00 497.28 m 429.00 516.28 l S
+0.0800 0.0900 0.1100 rg
+BT /F1 8.50 Tf 553.62 503.28 Td (Amazon \(Geniuslink\)) Tj ET
+0.6200 0.6500 0.6900 RG
+0.45 w 539.00 497.28 m 539.00 516.28 l S
+0.0800 0.0900 0.1100 rg
+BT /F1 8.50 Tf 656.00 503.28 Td (Notes) Tj ET
+0.6200 0.6500 0.6900 RG
+0.45 w 649.00 497.28 m 649.00 516.28 l S
+0.0800 0.0900 0.1100 RG
+0.65 w 39.00 497.28 m 802.89 497.28 l S
+0.9650 0.9700 0.9750 rg
+0.6200 0.6500 0.6900 RG
+0.45 w
+39.00 442.28 763.89 55.00 re B
+0.6200 0.6500 0.6900 RG
+0.40 w 67.00 442.28 m 67.00 497.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 389.00 442.28 m 389.00 497.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 429.00 442.28 m 429.00 497.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 539.00 442.28 m 539.00 497.28 l S
+0.6200 0.6500 0.6900 RG
+0.40 w 649.00 442.28 m 649.00 497.28 l S
+0.4800 0.5000 0.5300 rg
+BT /F1 8.50 Tf 48.75 466.78 Td (>>) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F1 9.00 Tf 74.00 483.28 Td (Digital multimeter) Tj ET
+0.0800 0.0900 0.1100 rg
+BT /F2 9.00 Tf 406.75 466.78 Td (1) Tj ET
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 452.50 466.78 Td (AliExpress Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 452.50 465.28 m 515.50 465.28 l S
+0.0000 0.2700 0.6200 rg
+BT /F1 8.40 Tf 570.90 466.78 Td (Amazon Link) Tj ET
+0.0000 0.2700 0.6200 RG
+0.45 w 570.90 465.28 m 617.10 465.28 l S
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 484.28 Td (Checks that the servo terminal is) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 474.28 Td (cut off from the Uno 5 V and that) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 464.28 Td (the adapter gives 5 V with the) Tj ET
+0.3000 0.3000 0.3000 rg
+BT /F3 8.00 Tf 656.00 454.28 Td (right polarity.) Tj ET
+0.5500 0.5500 0.5500 rg
+BT /F1 8.00 Tf 784.89 18.00 Td (3/3) Tj ET
+endstream
+endobj
+43 0 obj
+<< /Type /Annot /Subtype /Link /Rect [473.00 524.28 802.89 558.28] /Border [0 0 0] /A << /S /URI /URI (https://www.printables.com/@TomKnox_1638033/models) >> >>
+endobj
+44 0 obj
+<< /Type /Annot /Subtype /Link /Rect [434.00 444.28 534.00 495.28] /Border [0 0 0] /A << /S /URI /URI (https://s.click.aliexpress.com/e/_c3I5ZgCl) >> >>
+endobj
+45 0 obj
+<< /Type /Annot /Subtype /Link /Rect [544.00 444.28 644.00 495.28] /Border [0 0 0] /A << /S /URI /URI (https://geni.us/GAc3Jp) >> >>
+endobj
+46 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 841.89 595.28] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Annots [43 0 R 44 0 R 45 0 R] /Contents 42 0 R >>
+endobj
+xref
+0 47
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000136 00000 n 
+0000000206 00000 n 
+0000000281 00000 n 
+0000000359 00000 n 
+0000010348 00000 n 
+0000010523 00000 n 
+0000010690 00000 n 
+0000010857 00000 n 
+0000011026 00000 n 
+0000011175 00000 n 
+0000011344 00000 n 
+0000011491 00000 n 
+0000011660 00000 n 
+0000011809 00000 n 
+0000011978 00000 n 
+0000012128 00000 n 
+0000012296 00000 n 
+0000012442 00000 n 
+0000012693 00000 n 
+0000025739 00000 n 
+0000025916 00000 n 
+0000026085 00000 n 
+0000026235 00000 n 
+0000026404 00000 n 
+0000026554 00000 n 
+0000026723 00000 n 
+0000026871 00000 n 
+0000027040 00000 n 
+0000027189 00000 n 
+0000027358 00000 n 
+0000027506 00000 n 
+0000027675 00000 n 
+0000027824 00000 n 
+0000027992 00000 n 
+0000028138 00000 n 
+0000028305 00000 n 
+0000028453 00000 n 
+0000028620 00000 n 
+0000028766 00000 n 
+0000029063 00000 n 
+0000032045 00000 n 
+0000032222 00000 n 
+0000032391 00000 n 
+0000032540 00000 n 
+trailer
+<< /Size 47 /Root 1 0 R >>
+startxref
+32725
+%%EOF

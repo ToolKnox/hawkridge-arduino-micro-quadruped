@@ -1,0 +1,32 @@
+# GitHub Actions workflow for the Micro Quadruped firmware (written by Hawkridge).
+# The publish card copies this file to .github/workflows/firmware.yml in the GitHub repository; the paths below assume
+# the firmware folder sits at firmware/ in the repository root.
+name: firmware
+
+on:
+  push:
+    paths: ["firmware/**", ".github/workflows/firmware.yml"]
+  pull_request:
+    paths: ["firmware/**", ".github/workflows/firmware.yml"]
+  workflow_dispatch:
+
+jobs:
+  host-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Host unit tests (kinematics, calibration, gait, stop, commands, rate limit, attach order, EEPROM, idle rest)
+        run: make -C firmware/host-tests
+
+  build-uno:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/setup-arduino-cli@v2
+      - name: Install core and library (pinned)
+        run: |
+          arduino-cli core update-index
+          arduino-cli core install arduino:avr@1.8.8
+          arduino-cli lib install "Servo@1.3.0"
+      - name: Compile for arduino:avr:uno
+        run: arduino-cli compile --fqbn arduino:avr:uno --warnings all firmware/micro_quadruped
