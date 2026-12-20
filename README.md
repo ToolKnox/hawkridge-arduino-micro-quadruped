@@ -126,6 +126,8 @@ The gait moves one leg at a time, in the order front right, back left, front lef
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-arduino-micro-quadruped/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=arduino-micro-quadruped)
 - [Bill of Material (PDF)](docs/Arduino%20Micro%20Quadruped%20Robot%20with%2012%20Servos%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Arduino%20Micro%20Quadruped%20Robot%20with%2012%20Servos%20-%20Build%20Guide.pdf)
 
